@@ -1,0 +1,119 @@
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del cliente: Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Ticket emitido: #001 Ana · Retiros · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del cliente: Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Ticket emitido: #002 Luis · Depósitos · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del cliente: Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Ticket emitido: #003 Eva · Retiros · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del cliente: Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Ticket emitido: #004 Marta · Gestión de cuenta · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Depósitos (1):
+   #002 Luis · Depósitos · 15:08:53
+Retiros (2):
+   #001 Ana · Retiros · 15:08:53
+   #003 Eva · Retiros · 15:08:53
+Gestión de cuenta (1):
+   #004 Marta · Gestión de cuenta · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): En espera — Depósitos: 1 · Retiros: 2 · Gestión de cuenta: 1 · total: 4
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Llamando a #002 Luis · Depósitos · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Llamando a #001 Ana · Retiros · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): No hay clientes esperando para Depósitos.
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Llamando a #004 Marta · Gestión de cuenta · 15:08:53
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): No hay clientes esperando para Gestión de cuenta.
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Nombre del cliente: Servicio (1 = deposito, 2 = retiro, 3 = gestion_cuenta): Tipo de servicio no válido: 'hipoteca'. Usa uno de: "deposito", "retiro", "gestion_cuenta".
+No se emitió ningún ticket.
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Opción no válida. Escribe un número del 1 al 5.
+
+=== Banco Meridional · Cola de la sucursal ===
+1. Emitir ticket
+2. Llamar al siguiente cliente de un servicio
+3. Ver lista de espera por servicio
+4. Ver estadísticas
+5. Salir
+Elige una opción (1-5): Saliendo del gestor de la sucursal.
